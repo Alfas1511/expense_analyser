@@ -1,0 +1,15 @@
+{
+  "name": "expense_analyser",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Alfas Salim",
+  "type": "commonjs",
+  "main": "analyser.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
+}
